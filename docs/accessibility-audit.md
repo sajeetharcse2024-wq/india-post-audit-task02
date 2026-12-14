@@ -1,0 +1,19 @@
+# India Post Accessibility Audit
+
+Website: https://www.indiapost.gov.in/
+
+## Audit Areas
+
+1. Alternative text for images.
+2. Colour contrast.
+3. Keyboard focus visibility.
+4. Heading hierarchy.
+5. Navigation accessibility.
+
+## Evidence and Findings
+
+Record the actual observations, screenshots, severity and recommended improvements for each issue after testing.
+
+## Conclusion
+
+The audit identifies accessibility improvement opportunities and supports a more accessible website architecture.
