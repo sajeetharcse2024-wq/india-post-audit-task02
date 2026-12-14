@@ -17,3 +17,12 @@ Record the actual observations, screenshots, severity and recommended improvemen
 ## Conclusion
 
 The audit identifies accessibility improvement opportunities and supports a more accessible website architecture.
+
+
+### Finding 1: Image Alternative Text
+- Status: Passed for the images checked.
+- Evidence: The inspected images included alt text, such as "Digital India".
+
+### Finding 2: Lighthouse Accessibility
+- Status: Passed.
+- Evidence: Lighthouse Accessibility score: 100/100 (Desktop).
