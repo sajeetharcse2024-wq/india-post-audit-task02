@@ -31,3 +31,24 @@ Proposed feature: Postal Tracking Lookup.
 
 ## Conclusion
 This repository provides a foundation for an accessible and maintainable full-stack project.
+## Repository Documentation
+
+### Documentation Files
+
+The `docs/` folder contains the project audit documentation and supporting evidence.
+
+- `India_Post_Website_Performance_Audit.docx` – Website performance audit report.
+- `accessibility-audit.md` – Accessibility audit findings.
+- `keyboard-navigation-test.md` – Keyboard navigation testing documentation.
+- Screenshots – Supporting visual evidence collected during the audit.
+
+### Audit Scope
+
+- Website accessibility evaluation.
+- Performance analysis using Google Lighthouse.
+- Keyboard-only navigation testing.
+- Documentation of findings and evidence.
+
+### Project Status
+
+Initial repository structure and audit documentation have been created.
