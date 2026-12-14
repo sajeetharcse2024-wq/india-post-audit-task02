@@ -24,3 +24,10 @@ Actual issues observed during testing will be documented here with evidence and 
 
 ## Conclusion
 Keyboard-only testing helps identify accessibility barriers and improve website usability.
+
+## Keyboard Navigation Results
+
+- Tab: Passed — moves between links and other items.
+- Shift + Tab: Passed — moves backwards between items.
+- Visible focus: Passed — a blue outline highlights the focused item.
+- Enter: Tested — activates the focused link.
