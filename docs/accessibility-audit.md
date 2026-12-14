@@ -26,3 +26,10 @@ The audit identifies accessibility improvement opportunities and supports a more
 ### Finding 2: Lighthouse Accessibility
 - Status: Passed.
 - Evidence: Lighthouse Accessibility score: 100/100 (Desktop).
+
+
+
+### Finding 3: Heading Structure
+- Status: Passed for the check performed.
+- Evidence: The page contains an H1 heading with the text "India Post".
+- Observation: The heading uses the sr-only class, making it visually hidden but available to screen readers.
